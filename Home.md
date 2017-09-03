@@ -9,6 +9,6 @@ demo: http://www.tsadeoapp.info/playwithcss/PlayWithCss.html
 
 Client side application (javascript) - Firefox, Chrome, IE8 
 
-![snapshot](http://http://www.tsadeo.fr/snapshot/PlayWithCss.JPG)
+![snapshot](http://www.tsadeo.fr/snapshot/PlayWithCss.JPG)
 
 Site professionnel: http://www.tsadeo.fr/realisplaywithcss.html
